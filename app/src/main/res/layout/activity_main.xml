@@ -35,7 +35,8 @@
         android:backgroundTint="#E91E63"
         android:text="@string/play"
         android:textStyle="bold"
-        app:icon="@android:drawable/ic_media_play" />
+        app:icon="@android:drawable/ic_media_play"
+        app:rippleColor="#FFFEFE"/>
 
     <Button
         android:id="@+id/btnStop"
@@ -45,7 +46,8 @@
         android:backgroundTint="#E91E63"
         android:text="Stop"
         android:textStyle="bold"
-        app:icon="@android:drawable/dialog_frame" />
+        app:icon="@android:drawable/dialog_frame"
+        app:rippleColor="#FFFEFE"/>
 
 
 </LinearLayout>
